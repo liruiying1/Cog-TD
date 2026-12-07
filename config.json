@@ -1,0 +1,34 @@
+{
+  "train": {
+    "encoder": "residual",
+    "encoder_width": 128,
+    "residual_scale": 0.25,
+    "disc_lr": 0.0001,
+    "recon_weight": 30.0,
+    "end_weight": 20.0,
+    "lr": 0.001,
+    "epochs": 300,
+    "adv_pixels": 2048,
+    "seed": 8,
+    "log_every": 100,
+    "sigma": 0.0,
+    "w_guide": 10,
+    "rho": 0.05,
+    "adv_weight": 0.01,
+    "adv_start": 20,
+    "u_space": true,
+    "grad_balance": true,
+    "constraint": "kl",
+    "constraint_weight": 10
+  },
+  "bank_sigma": 0.05,
+  "samples": 8,
+  "sample_seed": 8,
+  "datasets": [
+    "syn1",
+    "syn2",
+    "tahoe"
+  ],
+  "neighbors": 4,
+  "tahoe_block": 5
+}

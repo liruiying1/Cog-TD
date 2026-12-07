@@ -1,4 +1,4 @@
-# Cog-TD · 10 + KL
+# Cog-TD
 
 支持 syn1、syn2 和 Tahoe。run.py 是训练和预测的统一入口。初始端元使用 VCA，观测 Y 或 HSI_1 的形状是 [波段, 高, 宽, 时相]。
 
